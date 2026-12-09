@@ -1,7 +1,7 @@
 ###################################################################################################
 # Name: Monthly Analysis with Monthly Denominators - Sensitivity Analysis
 # Project: COVID-19 diagnostic trends
-# Author: Marleen Bokern
+# Author: Marleen Bokern adapted by Angel Wong
 # Date Jul 2025
 # Description: Compare full data vs excluding medcodeid 
 ###################################################################################################
