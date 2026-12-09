@@ -1,0 +1,72 @@
+medcodeid,Observations,term,SnomedCTConceptId,prevalent_MB
+21441016,486125,infectious gastroenteritis,12463005,0
+42550011,2365518,gastroenteritis,25374005,0
+43567011,267,allergic gastroenteritis,26006005,0
+56238012,811,dietetic gastroenteritis,33687004,0
+65964017,6230,infectious colitis,39341005,0
+72962011,4282,enterocolitis,43752006,0
+91741012,11047,infectious enteritis,55184003,0
+118918011,253,toxic gastroenteritis,71583005,0
+179018017,28515,viral gastroenteritis,111843007,0
+286172019,23531,enteritis due to rotavirus,186150001,0
+286180014,579,"infectious colitis, enteritis and gastroenteritis",715852004,0
+286202010,35774,infectious diarrhoea nos,19213003,0
+287993012,11862,viral enteritis,78420004,0
+303003018,168,radiation gastroenteritis,197011006,0
+303005013,122,radiation enterocolitis,197013009,0
+303006014,16,radiation gastroenteritis nos,197011006,0
+303010012,48,toxic enterocolitis,197018000,0
+303014015,64,toxic gastroenteritis nos,71583005,0
+303024011,386,allergic enterocolitis,197024006,0
+303026013,76,allergic gastroenteritis nos,26006005,0
+303034019,134,dietetic enterocolitis,197030006,0
+303036017,95,dietetic gastroenteritis nos,33687004,0
+360012013,7248,infantile gastroenteritis,240332005,0
+395323013,1499,"colitis, enteritis and gastroenteritis presumed infectious",266081001,0
+396363015,1035,allergic gastroenteritis and colitis,266451002,0
+396366011,5602,other non-infective gastroenteritis and colitis nos,25374005,0
+396367019,8309,non-infective gastroenteritis nos,12574004,0
+443812018,88431,salmonella gastroenteritis,42338000,0
+451427012,29099,infantile viral gastroenteritis,308119005,0
+473395016,42792,gastric flu,12463005,0
+479228018,20454,infectious diarrhoea,19213003,0
+494676019,23,chronic ischaemic enterocolitis,46882000,0
+1494813012,402789,gastroenteritis - presumed infectious origin,57419008,0
+3527403015,13,food-protein induced enterocolitis syndrome,737315000,0
+3527405010,28,fpies - food-protein induced enterocolitis syndrome,737315000,0
+61191000006113,1628994,viral gastroenteritis,111843007,0
+85891000006115,4829,ulcerative enterocolitis,235714007,0
+208361000006117,2493,presumed non-infectious diarrhoea,69980003,0
+234701000006118,6280,perinatal necrotising enterocolitis,397729009,0
+281111000006111,5011,noninfectious gastroenteritis,12574004,0
+298581000006116,657,organism specific culture for helicobacter pylori in gastric fluid positive,502661000000105,0
+377011000006119,26304,gastroenteritis presumed infectious,57419008,0
+415991000006119,522,[x]other specified noninfective gastroenteritis+colitis,25374005,0
+572061000006117,507,"colitis, enteritis and gastroenteritis presumed infect nos",266081001,0
+619761000006113,121006,infectious diarrhoeal disease,19213003,0
+878941000006117,90252,gastroenteritis - viral + nos,12463005,0
+906161000006117,1048,[rfc] gastroenteritis,906161000006101,0
+1174781000000115,6169,enteritis due to norovirus,445152004,0
+1816481000006111,767,gastroenteritis and colitis of unknown origin,25374005,0
+2015181000006112,3484,norovirus infection,721763002,0
+2016541000006116,78,free from signs and symptoms of norovirus infection for at least 48 hours,2016541000006100,0
+2542011000006117,25,necrotising enterocolitis,2707005,0
+2905891000006110,63,ge - gastroenteritis,25374005,0
+3092971000006111,368,acute infective gastroenteritis,36789003,0
+3634541000006115,3712,acute gastroenteritis,69776003,0
+3652761000006117,42,adenoviral enteritis,70880006,0
+4740951000006113,81,enteritis caused by rotavirus,186150001,0
+4838411000006119,111,neonatal necrotising enterocolitis,206525008,0
+5089101000006117,27,adenoviral gastroenteritis,236063005,0
+5559951000006112,77,bacterial gastroenteritis,274080003,0
+6591311000006116,10,antibiotic enterocolitis,397696004,0
+6746021000006114,187,norovirus,407359000,0
+6883951000006117,187,viral gastroenteritis due to rotavirus,415822001,0
+6908421000006115,262,rotavirus,417542000,0
+7303631000006118,100,norovirus infection,445152004,0
+7303651000006113,10,inflammation of intestine caused by norovirus,445152004,0
+7822681000006119,26,infection caused by norovirus,721763002,0
+8258351000006119,67,necrotising enterocolitis,805601000000103,0
+13012291000006116,54,gastroenteritis caused by sars-cov-2 (severe acute respiratory syndrome coronavirus 2),1240571000000101,0
+14614111000006116,169,infectious enteritis of intestine,55184003,0
+14616711000006112,139,viral enteritis of intestine,78420004,0
